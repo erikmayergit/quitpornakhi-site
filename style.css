@@ -1,0 +1,37 @@
+/* Quit Porn: support, privacy, terms and the not-found page. Same dawn look as the home page (home.css), plain reading pages. */
+@font-face{font-family:Bricolage;src:url(fonts/BricolageGrotesque.woff2) format("woff2");font-weight:400 800;font-stretch:100%;font-display:swap}
+@font-face{font-family:Schibsted;src:url(fonts/SchibstedGrotesk.woff2) format("woff2");font-weight:400 800;font-display:swap}
+:root{--bg:#f5efdf;--card:#fffaf0;--line:#0c2b221f;--ink:#0c2b22;--text:#23413a;--mute:#52695f;--acc:#bf4a12;--gold:#e9c27a;--chipt:#f7dfa8}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.6 Schibsted,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc);font-weight:600;text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:8px}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+header{border-bottom:1px solid var(--line);background:linear-gradient(90deg,#d9ece4,#f3eedd 60%,#f6dcb4)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font:800 21px/1 Bricolage,system-ui;letter-spacing:-.035em}
+.brand img{width:34px;height:34px;border-radius:9px;box-shadow:0 4px 12px #0c2b2240}
+nav a{display:inline-flex;align-items:center;min-height:44px;color:var(--mute);text-decoration:none;margin-left:18px;font-weight:600;font-size:15px}
+nav a:hover,nav a[aria-current]{color:var(--ink)}
+.hero{padding:72px 0 80px}
+.tag{display:inline-block;background:var(--ink);color:var(--chipt);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:5px 12px;border-radius:99px}
+h1{font:500 clamp(40px,8vw,64px)/1.02 Bricolage,system-ui;letter-spacing:-.035em;margin:18px 0;color:var(--ink);text-wrap:balance}
+h1 b{display:block;font-weight:800}
+h1 em{font-style:normal;color:var(--acc)}
+.lead{font-size:20px;color:var(--mute);max-width:560px;margin:0}
+.cta{display:inline-flex;align-items:center;min-height:52px;margin-top:30px;background:linear-gradient(180deg,#f7d684,#dba94f);color:#2a1a02;font-weight:800;text-decoration:none;padding:0 26px;border-radius:99px}
+.doc{padding:44px 0 70px}
+.doc h1{font-size:clamp(34px,7vw,52px);font-weight:800}
+.doc h2{font:800 25px/1.2 Bricolage,system-ui;margin:42px 0 8px;letter-spacing:-.02em;color:var(--ink)}
+.doc h3{font-size:18px;font-weight:800;margin:24px 0 4px;color:var(--ink)}
+.doc .muted{color:var(--mute)}
+.box{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:16px 20px;margin:18px 0}
+.box.open{border-left-color:var(--acc)}
+.tc{background:#fff1cf;border-radius:6px;padding:0 5px;font-weight:600;color:#6a4a10}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0}
+th,td{text-align:left;vertical-align:top;padding:10px 8px;border-bottom:1px solid var(--line)}
+th{color:var(--mute);font-weight:600}
+footer{padding:28px 0 40px;background:#082219;color:#a9bcb4;font-size:14px}
+footer a{display:inline-flex;align-items:center;min-height:44px;color:#dfe8e3;margin-right:16px;font-weight:500}
+@media (max-width:520px){nav a{margin-left:12px;font-size:14px}.brand span{display:none}}
